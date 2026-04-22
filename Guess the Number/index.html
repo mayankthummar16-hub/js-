@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess Numbetr</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<body>
+    <div id="wrapper">
+        <h1>Number   Guessing game</h1>
+        <p>Try and Guess a random number between 1 and 100</p>
+        <P> you have  10 attempts to the guess  right  number</P>
+        <br>
+        <form class="form">
+            <label for="guessField" id="guess">Guess The Number</label>
+            <input type="text" id="textField" class="guessField">
+            <input type="submit" id="subt" value="Submit Guess" class="guesssubmit">
+         </form>
+          <div class="resultParas">
+            <p >Previous Guesses: <span class="guesses"></span></p>
+            <p >Guesses Remaining: <span class="lastResult">10</span></p>
+            <p class="lowOrHi"></p>
+    </div>
+    <script src="Guess.js"></script>
+</body>
+</html>
